@@ -62,11 +62,22 @@ section{padding:88px 0}.section-head{margin-bottom:38px}.section-head .eyebrow{c
 footer{background:#382635;color:#9caabd;padding:22px 0;font-size:.8rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 @media(max-width:760px){.impact-grid,.impact-detail{grid-template-columns:1fr}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#14263d;padding:20px 5%;flex-direction:column;gap:15px}.nav-links.open{display:flex}.menu{display:block}.hero{padding:78px 0}.about-grid,.job,.contact-box{grid-template-columns:1fr;display:grid}.job{gap:8px}.skills-grid,.award-grid{grid-template-columns:1fr 1fr}.project-grid,.education-grid{grid-template-columns:1fr}.contact-box{padding:30px}.hero-note{gap:22px}section{padding:65px 0}}
 @media(max-width:460px){.skills-grid,.award-grid{grid-template-columns:1fr}.hero h1{font-size:3rem}}
+
+.resume-modal{display:none;position:fixed;inset:0;z-index:1100;background:rgba(34,20,31,.78);padding:18px;align-items:center;justify-content:center}
+.resume-modal.open{display:flex}
+.resume-dialog{width:min(100%,1000px);height:min(92vh,900px);background:var(--paper);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 25px 80px #21152266}
+.resume-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 18px;background:var(--navy);color:white}
+.resume-toolbar strong{font:600 1.1rem "Playfair Display",serif}
+.resume-toolbar-actions{display:flex;align-items:center;gap:9px}
+.resume-download{background:var(--gold);color:var(--navy);padding:9px 15px;border-radius:999px;font-size:.8rem;font-weight:700}
+.resume-close{border:1px solid #ffffff55;background:transparent;color:white;width:36px;height:36px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.resume-frame{border:0;width:100%;height:100%;flex:1;background:#eee}
+@media(max-width:600px){.resume-modal{padding:8px}.resume-dialog{height:95vh}.resume-toolbar{padding:11px}.resume-toolbar strong{font-size:.95rem}.resume-download{padding:8px 11px;font-size:.74rem}}
 </style>
 </head>
 <body>
-<nav><div class="wrap nav-inner"><a class="brand" href="#home">RUBYLYN<span>.</span></a><button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button><div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#training-impact">Training Impact</a><a href="#skills">Skills</a><a href="#work">Selected Work</a><a href="#achievements">Achievements</a><a href="https://rubylynborromeobdph-dev.github.io/rubylyn-portfolio/Rubylyn_Borromeo_Resume.pdf" target="_blank" rel="noopener">View Resume</a><a href="#contact">Contact</a></div></div></nav>
-<header class="hero" id="home"><div class="wrap"><div class="eyebrow">Executive Support · Operations · AI Training</div><h1>Thoughtful support.<br><em>Meaningful</em> impact.</h1><p>I'm Rubylyn Borromeo, an Executive Assistant and administrative professional who brings structure to busy days, clarity to complex workflows, and care to the details that keep teams moving.</p><div class="hero-actions"><a class="btn btn-gold" href="#contact">Let's connect</a><a class="btn btn-outline" href="https://rubylynborromeobdph-dev.github.io/rubylyn-portfolio/Rubylyn_Borromeo_Resume.pdf" target="_blank" rel="noopener">View my resume</a><a class="btn btn-outline" href="#experience">Explore my experience</a></div><div class="hero-note"><div><strong>100+</strong>Content Moderators trained</div><div><strong>20+</strong>Operations leaders trained</div><div><strong>2024 & 2025</strong>Top Trainer of the Year</div></div></div></header>
+<nav><div class="wrap nav-inner"><a class="brand" href="#home">RUBYLYN<span>.</span></a><button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button><div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#training-impact">Training Impact</a><a href="#skills">Skills</a><a href="#work">Selected Work</a><a href="#achievements">Achievements</a><a href="#resumePreview" onclick="openResumePreview(event)">View Resume</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero" id="home"><div class="wrap"><div class="eyebrow">Executive Support · Operations · AI Training</div><h1>Thoughtful support.<br><em>Meaningful</em> impact.</h1><p>I'm Rubylyn Borromeo, an Executive Assistant and administrative professional who brings structure to busy days, clarity to complex workflows, and care to the details that keep teams moving.</p><div class="hero-actions"><a class="btn btn-gold" href="#contact">Let's connect</a><a class="btn btn-outline" href="#resumePreview" onclick="openResumePreview(event)">View my resume</a><a class="btn btn-outline" href="#experience">Explore my experience</a></div><div class="hero-note"><div><strong>100+</strong>Content Moderators trained</div><div><strong>20+</strong>Operations leaders trained</div><div><strong>2024 & 2025</strong>Top Trainer of the Year</div></div></div></header>
 <main>
 <section id="about"><div class="wrap about-grid"><div><div class="section-head"><div class="eyebrow">A little about me</div><h2>Organized by nature.<br>Driven by progress.</h2></div><div class="about-copy"><p>My career has taken me through customer service, content moderation, training, AI data work, and executive administration. Each role strengthened the way I communicate, solve problems, manage information, and support people.</p><p>Today, I bring that experience into executive and administrative support. I help manage day-to-day priorities, coordinate communications, maintain records, support events, build practical workflows, and keep important details from slipping through the cracks.</p><p>I enjoy learning new systems and finding better ways to work. Whether I'm updating a website, organizing donor information, preparing reports, or documenting a process, my focus is the same: make the work clearer, smoother, and more dependable.</p><div class="quote">“Good support is often quiet, but its impact is felt everywhere.”</div></div></div><aside class="focus-card"><h3>What I bring to the table</h3><ul class="focus-list"><li>Proactive executive and administrative support</li><li>Calendar, communication and task coordination</li><li>Process documentation and workflow improvement</li><li>Accurate data handling and reporting</li><li>Website, event and form administration</li><li>Adaptability, discretion and follow-through</li></ul></aside></div></section>
 <section class="soft" id="experience"><div class="wrap"><div class="section-head"><div class="eyebrow">Career journey</div><h2>Experience that connects the dots.</h2><p>A mix of people-focused service, operational discipline, training, AI evaluation, and hands-on executive support.</p></div><div class="timeline">
@@ -118,7 +129,7 @@ footer{background:#382635;color:#9caabd;padding:22px 0;font-size:.8rem}.footer-i
 <span class="action-copy">Drop me a note<small>I'd love to hear from you</small></span>
 </button>
 <a href="https://www.linkedin.com/in/rubylyn-borromeo-31a4692ba" target="_blank" rel="noopener">↗ LinkedIn Profile</a>
-<a href="https://rubylynborromeobdph-dev.github.io/rubylyn-portfolio/Rubylyn_Borromeo_Resume.pdf" target="_blank" rel="noopener">↗ View Resume PDF</a>
+<a href="#resumePreview" onclick="openResumePreview(event)">↗ View Resume</a>
 <span>Iloilo City, Philippines</span>
 </div></div></div></section>
 </main>
@@ -155,5 +166,22 @@ document.getElementById('portfolioContactForm').addEventListener('submit',async 
  }catch(error){status.textContent='There was a connection issue. Please try again.';}
  finally{button.disabled=false;button.textContent='Send Message ↗';}
 });
+</script>
+<div class="resume-modal" id="resumePreview" role="dialog" aria-modal="true" aria-labelledby="resumePreviewTitle" onclick="if(event.target===this)closeResumePreview()">
+<div class="resume-dialog">
+<div class="resume-toolbar">
+<strong id="resumePreviewTitle">Rubylyn Borromeo | Resume</strong>
+<div class="resume-toolbar-actions">
+<a class="resume-download" href="https://rubylynborromeobdph-dev.github.io/rubylyn-portfolio/Rubylyn_Borromeo_Resume.pdf" download="Rubylyn_Borromeo_Resume.pdf">↓ Download PDF</a>
+<button class="resume-close" type="button" onclick="closeResumePreview()" aria-label="Close resume preview">×</button>
+</div>
+</div>
+<iframe class="resume-frame" src="https://rubylynborromeobdph-dev.github.io/rubylyn-portfolio/Rubylyn_Borromeo_Resume.pdf#toolbar=1&navpanes=0" title="Resume PDF preview"></iframe>
+</div>
+</div>
+<script>
+function openResumePreview(event){if(event)event.preventDefault();const modal=document.getElementById('resumePreview');modal.classList.add('open');document.body.style.overflow='hidden';}
+function closeResumePreview(){document.getElementById('resumePreview').classList.remove('open');document.body.style.overflow='';}
+document.addEventListener('keydown',function(event){if(event.key==='Escape'){closeResumePreview();}});
 </script>
 </body></html>
